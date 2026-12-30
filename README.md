@@ -86,4 +86,8 @@ Filing dates can differ from actual event dates. Director and shareholder inform
 
 ## Deployment instructions
 
-When ready to deploy, import the project into Vercel with the Vite preset. Use `npm ci` for installation, `npm run build` for the build command and `dist` as the output directory. Review the deployment preview before publishing.
+When ready to deploy, import the project into Vercel with the Vite preset. Use `npm ci` for installation, `npm run build` for the build command and `dist` as the output directory. Review the deployment preview before publishing.   
+
+## Vercel Linlk 
+https://companystory-beryl.vercel.app/
+
